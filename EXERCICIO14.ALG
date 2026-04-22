@@ -1,22 +1,21 @@
-Algoritmo "Par ou Ímpar"
+Algoritmo "Conversão de Metros para Centímetros"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição:  Leia um número inteiro. Se o resto da divisão por 2
-//for zero, exiba "Par", senão exiba "Ímpar".
+// Descrição: Leia um valor em metros e converta para centímetros.
 // Autor(a): Pedro Nunes da Silva
-// Data atual: 10/04/2026
+// Data atual: 06/04/2026
 Var
 // Seção de Declarações das variáveis 
-numero:inteiro
+cm, metros: inteiro
+
 
 Inicio
-// Seção de Comandos, procedimento, funções, operadores, etc... 
-escreval("Digite o numero que você deseja saber se é par ou impar:")
-leia(numero)
-se (numero mod 2 = 0) entao
-escreval ("O numero digitado é par")
-senao
-escreval ("O numero digitado é impar")
-fimse
+// Seção de Comandos, procedimento, funções, operadores, etc...
+escreval ("Digite quantos metros você ira converter para centimetros")
+leia(metros)
+cm <- metros * 100
+escreval ("Você tem: ",cm, "cm")
+
+
 
 Fimalgoritmo

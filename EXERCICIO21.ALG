@@ -1,35 +1,24 @@
-Algoritmo "Conceitos de notas"
+Algoritmo "Perímetro de um Retângulo"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição:  Leia a nota final de um aluno (0 a 10) e classifique-a:
-// >= 9 (A), >= 7.5 (B), >= 6 (C), < 6 (D).
+// Descrição: Leia o valor do lado de um retangulo e calcule o perímetro.
 // Autor(a): Pedro Nunes da Silva
-// Data atual: 11/04/2026
+// Data atual: 06/04/2026
 Var
-   // Seção de Declarações das variáveis
-   nota:real
+// Seção de Declarações das variáveis
+largura, altura, perimetro: real
 
 
 Inicio
-   // Seção de Comandos, procedimento, funções, operadores, etc...
-   escreval ("Digite a nota do aluno")
-   leia (nota)
+// Seção de Comandos, procedimento, funções, operadores, etc...
+escreval ("Digite a largura do retângulo: ")
+leia(largura)
+escreval ("Digite a altura do retângulo: ")
+leia(altura)
 
-   Se (nota >= 9) entao
-      escreval ("O aluno ficou com A")
-   senão
-      se (nota >= 7.5) entao
-         escreval ("O aluno ficou com B")
-      senão
-         se (nota >= 6) entao
-            escreval ("O aluno ficou com C")
-         senao
-            (nota < 6) entao
-            escreval ("O aluno ficou com D")
-         fimse
-      fimse
-   fimse
+perimetro<- (largura + altura) * 2
+escreval ("O perimetro do retângulo é ", perimetro)
+
 
 
 Fimalgoritmo
-

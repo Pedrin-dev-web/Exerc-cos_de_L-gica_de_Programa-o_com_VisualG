@@ -1,26 +1,24 @@
-Algoritmo "Teste de paridade"
+Algoritmo "Área do Triângulo"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição: Leia um número inteiro. Use o operador MOD
-//(resto da divisão) por 2. Se o resultado for 0, exiba "O número é par".
+// Descrição: Leia a base e a altura de um triângulo e calcule
+// sua área.
 // Autor(a): Pedro Nunes da Silva
-// Data atual: 10/04/2026
+// Data atual: 06/04/2026
 Var
-// Seção de Declarações das variáveis
-numero: inteiro
+// Seção de Declarações das variáveis 
+base, altura, area:real
+
 
 Inicio
-escreval("Digite um número inteiro: ")
-leia(numero)
+// Seção de Comandos, procedimento, funções, operadores, etc...
+escreval ("Digite a base do triângulo:")
+leia(base)
+escreval ("Digite a altura do triângulo:")
+leia(altura)
+area <- (base*altura) / 2
+escreval ("A área do triângulo é: ", area)
 
-se numero MOD 2 = 0 entao
-   escreval("O número é par")
-senao
-   escreval("O número é ímpar")
-fimse
+
 
 Fimalgoritmo
-
-
-
-

@@ -1,28 +1,25 @@
-Algoritmo "Sinal do número"
+Algoritmo "Troca de Valores"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição: Leia um número inteiro. Verifique e exiba se ele é
-// Positivo, Negativo ou Zero.
+// Descrição: Leia dois valores armazenados nas variáveis A e B.
+// Troque os valores entre elas.
 // Autor(a): Pedro Nunes da Silva
-// Data atual: 11/04/2026
+// Data atual: 06/04/2026
 Var
-   // Seção de Declarações das variáveis
-   numero:real
+// Seção de Declarações das variáveis
+valor1, valor2: real
 
 
 Inicio
-   // Seção de Comandos, procedimento, funções, operadores, etc...
-   escreval ("Digite um numero")
-   leia (numero)
-   se (numero > 0) entao
-      escreval ("Numero é positivo")
-   senão
-      se (numero = 0) entao
-         escreval ("Numero é zero")
-      senao
-         escreval ("Numero é negativo")
-      fimse
-   fimse
+// Seção de Comandos, procedimento, funções, operadores, etc...
+escreval ("Digite o valor do A: ")
+leia(valor1)
+escreval ("Digite o valor do B: ")
+leia(valor2)
+
+escreval("O valor de A é: ", valor2)
+escreval("O valor de B é: ", valor1)
+
 
 
 Fimalgoritmo

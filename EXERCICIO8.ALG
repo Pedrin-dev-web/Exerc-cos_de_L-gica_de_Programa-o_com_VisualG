@@ -1,26 +1,22 @@
-Algoritmo "Múltiplos"
+Algoritmo "Comprimento da Circunferência"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição: Leia dois números inteiros. Se o primeiro número for
-// divisível pelo segundo (resto da divisão igual a zero), exiba
-//"O primeiro é múltiplo do segundo".
+// Descrição: Leia o raio de um círculo e calcule o comprimento
+// da circunferência.
 // Autor(a): Pedro Nunes da Silva
-// Data atual: 10/04/2026
+// Data atual: 06/04/2026
 Var
-// Seção de Declarações das variáveis 
-numero1, numero2:inteiro
+// Seção de Declarações das variáveis
+raio, comprimento, p: real
+
 
 Inicio
-// Seção de Comandos, procedimento, funções, operadores, etc... 
-escreval ("Digite o primeiro numero")
-leia (numero1)
-escreval ("Digite o segundo numero")
-leia (numero2)
-
-se (numero1 mod numero2 = 0) entao
-escreval ("O primeiro numero é múltiplo do segundo")
-fimse
-
+// Seção de Comandos, procedimento, funções, operadores, etc...
+escreval ("Digite o raio do círculo")
+leia (raio)
+p<- 3,14
+comprimento<- 2*p*raio
+escreval("o comprimento do círculo é: ", comprimento)
 
 
 Fimalgoritmo

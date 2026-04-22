@@ -1,22 +1,26 @@
-Algoritmo "Aviso de superaquecimento"
+Algoritmo "Área do Trapézio"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição:  Leia a temperatura de um roteador. Se for maior que 75
-// graus, exiba "Alerta de superaquecimento de hardware".
+// Descrição: Leia a base maior, a base menor e a altura de
+// um trapézio e calcule sua área.
 // Autor(a): Pedro Nunes da Silva
-// Data atual: 10/04/2026
+// Data atual: 06/04/2026
 Var
 // Seção de Declarações das variáveis 
-temperatura:inteiro
+base1,base2, altura, area: real
 
 
 Inicio
-// Seção de Comandos, procedimento, funções, operadores, etc... 
-escreval ("Digite a temperatura do seu roteador")
-leia(temperatura)
-se temperatura > 75 entao
-escreval ("ALERTA DE SUPERAQUECIMENTO DE HADWARE")
-fimse
+// Seção de Comandos, procedimento, funções, operadores, etc...
+escreval("Digite a base maior do trapézio")
+leia(base1)
+escreval("Digite a base menor do trapézio")
+leia(base2)
+escreval("Digite a altura do trapézio")
+leia(altura)
+area <- ((base1 + base2) *altura) / 2
+escreval("A área do trapézio é: ", area)
+
 
 
 Fimalgoritmo

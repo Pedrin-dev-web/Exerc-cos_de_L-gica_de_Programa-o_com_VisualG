@@ -1,22 +1,25 @@
-Algoritmo "Análise de pacotes"
+Algoritmo "Consumo Médio de Combustível"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição:  Leia a quantidade de pacotes perdidos em uma transmissão.
-// Se o valor for diferente de zero, exiba "Transmissão com perdas",
-// senão exiba "Transmissão perfeita".
+// Descrição: Leia a distância percorrida por um carro e o total
+// de combustível gasto. Calcule o consumo médio.
 // Autor(a): Pedro Nunes da Silva
-// Data atual: 10/04/2026
+// Data atual: 06/04/2026
 Var
-pacotes:inteiro
+// Seção de Declarações das variáveis
+distancia, combustivel, consumo: real
+
 
 Inicio
-escreval("Digite o a quantidade de pacotes perdidos da trasmissão: ")
-leia(pacotes)
+// Seção de Comandos, procedimento, funções, operadores, etc...
+escreval ("Digite quantos km você andou:")
+leia(distancia)
+escreval ("Digite quantos litros de gasolina você gastou:")
+leia(combustivel)
 
-se pacotes = 0 entao
-escreval("Transmissão com perdas")
-senao
-escreval("Transmissão perfeita")
-fimse
+consumo<- distancia / combustivel
+escreval ("O consumo de gasolina por km rodado foi de: ", consumo)
+
+
 
 Fimalgoritmo

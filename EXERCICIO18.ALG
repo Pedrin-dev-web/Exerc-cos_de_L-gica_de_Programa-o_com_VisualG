@@ -1,25 +1,27 @@
-Algoritmo "Autenticação básica"
+Algoritmo "Valor do Desconto"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição:  Leia um nome de usuário e uma senha (como caractere).
- // Se usuário for "admin" e senha for "12345", exiba "Acesso Liberado",
- // senão exiba "Credenciais Inválidas".
+// Descrição: Leia o valor de um produto e o percentual de desconto.
+// Calcule o valor do desconto e o preço final.
 // Autor(a): Pedro Nunes da Silva
-// Data atual: 10/04/2026
+// Data atual: 06/04/2026
 Var
-usuario, senha: caractere
+// Seção de Declarações das variáveis
+valor, porcentagem, valordesconto, valornovo: real
+
 
 Inicio
+// Seção de Comandos, procedimento, funções, operadores, etc...
+escreval ("Digite o valor do produtos que você comprou:")
+leia(valor)
+escreval ("Digite a porcentagem de desconto que você recebeu:")
+leia(porcentagem)
 
-escreval("Digite o nome do usuário: ")
-leia(usuario)
-escreval("Digite a senha: ")
-leia(senha)
+valordesconto<- (valor * porcentagem) / 100
+valornovo<- valor - valordesconto
+escreval("Valor do desconto: ", valordesconto:0:2)
+escreval("Preço final: ", valornovo:0:2)
 
-se (usuario = "admin") e (senha = "12345") entao
-escreval("Acesso Liberado")
-senao
-escreval("Credenciais Inválidas")
-fimse
+
 
 Fimalgoritmo

@@ -1,22 +1,22 @@
-Algoritmo "Monitoramento de CPU"
+Algoritmo "Área do Quadrado"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição: Leia a taxa de uso da CPU de um servidor em porcentagem.
-// Se o valor ultrapassar 85%, exiba "Alerta: Sobrecarga no servidor".
+// Descrição: Leia o valor do lado de um quadrado e calcule sua área.
 // Autor(a): Pedro Nunes da Silva
-// Data atual: 10/04/2026
+// Data atual: 06/04/2026
 Var
-// Seção de Declarações das variáveis
-usoservidor:real
-
+// Seção de Declarações das variáveis 
+base, altura, area: inteiro
 
 Inicio
-// Seção de Comandos, procedimento, funções, operadores, etc... 
-escreval ("Escreva a porcentagem do uso do servidor")
-leia(usoservidor)
-se usoservidor > 85 entao
-escreval ("ALERTA: Sobrecarga no servidor")
-fimse
+// Seção de Comandos, procedimento, funções, operadores, etc...
+escreval ("Digite a base do quadrado")
+leia (base)
+escreval ("Digite a altura do quadrado")
+leia (altura)
+area <- base*altura
+escreval ("A área do quadrado é:", area)
+
 
 
 Fimalgoritmo

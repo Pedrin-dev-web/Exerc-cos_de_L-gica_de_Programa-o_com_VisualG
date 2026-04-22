@@ -1,25 +1,23 @@
-Algoritmo "Desconto de material didático"
+Algoritmo "Conversão de Temperatura"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição:  Leia o valor total da compra de livros. Se o valor
-//passar de R$ 200.00, aplique um desconto de 10% e exiba o novo
-//valor. Senão, exiba o valor original informando que não houve
-// desconto.
+// Descrição: Leia uma temperatura em graus Celsius e converta
+// para Fahrenheit.
 // Autor(a): Pedro Nunes da Silva
-// Data atual: 10/04/2026
+// Data atual: 06/04/2026
 Var
-compra,desconto,reajuste:real
+// Seção de Declarações das variáveis
+temperatura, convertido: real
+
 
 Inicio
-escreval("Digite o valor da compra: ")
-leia(compra)
+// Seção de Comandos, procedimento, funções, operadores, etc...
+escreval ("Digite a temperatura que você quer converter")
+leia(temperatura)
 
-se compra > 200 entao
-reajuste<- ((compra * 10) / 100)
-desconto <- compra - reajuste
-escreval(" O valor da compra com desconto foi: ", desconto)
-senao
-escreval("O valor da compra foi :", compra)
-fimse
+convertido<- (temperatura * 9/5) + 32
+escreval ("A temperatura convertida para Fahrenheit é ", convertido)
+
+
 
 Fimalgoritmo

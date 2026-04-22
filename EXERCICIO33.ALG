@@ -1,34 +1,33 @@
-Algoritmo "Acesso a laboratório restrito"
+Algoritmo "Cálculo do saldo atual da conta"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição:  Leia se o aluno possui agendamento (Verdadeiro/Falso) e
-// se o professor responsável está presente (Verdadeiro/Falso). Permita
-// a entrada (exiba "Acesso Autorizado") apenas se (Aluno tem
-//agendamento OU Professor presente) E NÃO houver manutenção no
-//laboratório (leia esta variável booleana também).
-// Autor: Pedro Nunes da Silva
-// Data atual: 11/04/2026
+// Descrição: Ler número da conta, saldo, débito e crédito, calcular o
+// saldo atual e informar se ele é positivo ou negativo.
+// Autor(a): Pedro Nunes da Silva
+// Data atual: 15/04/2026
 Var
    // Seção de Declarações das variáveis
-   agendamento, presente, manutencao: logico
+   conta, saldo, debito, credito, saldototal: real
+
 
 
 Inicio
    // Seção de Comandos, procedimento, funções, operadores, etc...
-   escreval ("Aluno possui agendamento? ")
-   escreval("Digite verdadeiro ou falso")
-   leia (agendamento)
-   escreval ("A professora está presente?")
-   escreval("Digite verdadeiro ou falso")
-   leia (presente)
-   escreval("O laboratório está em manutenção?")
-   escreval("Digite verdadeiro ou falso")
-   leia(manutencao)
-   
-   se ((agendamento = verdadeiro) ou (presente = verdadeiro)) e (manutencao = falso) entao
-      escreval("Acesso autorizado")
+   escreval("Escreva a sua conta bancaria: ")
+   leia(conta)
+   escreval("digite o saldo da conta: ")
+   leia(conta)
+   escreval("digite o debito da conta: ")
+   leia(debito)
+   escreval("digite o credito da conta: ")
+   leia(credito)
+   saldototal<- ((saldo - debito) + credito)
+   se (saldototal >= 0) entao
+      escreval ("Saldo positivo", saldototal)
    senao
-      escreval("Acesso negado")
+      escreval ("Saldo negativo", saldototal)
    fimse
+
+
 
 Fimalgoritmo

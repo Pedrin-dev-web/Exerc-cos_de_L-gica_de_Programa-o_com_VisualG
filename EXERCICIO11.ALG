@@ -1,25 +1,24 @@
-Algoritmo "Maior valor"
+Algoritmo "Área do Paralelogramo"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição:  Leia dois números reais diferentes e exiba qual
-//deles é o maior.
+// Descrição: Leia a base e a altura de um paralelogramo e calcule sua área.
 // Autor(a): Pedro Nunes da Silva
-// Data atual: 10/04/2026
+// Data atual: 06/04/2026
 Var
-// Seção de Declarações das variáveis
-numero1,numero2: inteiro
+// Seção de Declarações das variáveis 
+base, altura, area: inteiro
 
 
 Inicio
-// Seção de Comandos, procedimento, funções, operadores, etc...
-escreval ("Digite o primeiro numero")
-leia(numero1)
-escreval ("Digite o segundo numero")
-leia(numero2)
-se numero1>numero2 entao
-escreva("O primeiro numero digitado é maior que o segundo numero digitado")
-senao
-escreval ("O segundo numero digitado é maior que o primeiro numero digitado")
-fimse
+// Seção de Comandos, procedimento, funções, operadores, etc... 
+escreval ("Digite a base do Paralelogramo")
+leia (base)
+escreval ("Digite a altura do Paralelogramo")
+leia (altura)
+area <- altura*base
+escreval ("A área do Paralelogramo é: ", area)
+
+
+
 
 Fimalgoritmo

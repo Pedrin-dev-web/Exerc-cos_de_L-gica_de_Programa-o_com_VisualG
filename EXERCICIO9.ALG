@@ -1,27 +1,24 @@
-Algoritmo "Idade mínima"
+Algoritmo "Área do Losango"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição: Leia o ano de nascimento de um usuário e o ano atual.
-//Se a diferença for maior ou igual a 18, exiba "Maior de idade".
+// Descrição: Leia os valores da diagonal maior e da diagonal
+// menor de um losango e calcule sua área.
 // Autor(a): Pedro Nunes da Silva
-// Data atual: 10/04/2026
+// Data atual: 06/04/2026
 Var
-// Seção de Declarações das variáveis
-ano,idade:inteiro
-
+// Seção de Declarações das variáveis 
+diagonal1, diagonal2, area: real
 
 Inicio
 // Seção de Comandos, procedimento, funções, operadores, etc...
-escreval("Digite o ano que você nasceu")
-leia(ano)
-idade<- 2026 - ano
-se idade>=18 entao
-escreval("Você é maior de idade")
-senao
-escreval ("Você é menor de idade")
-fimse
+escreval ("Digite o diagonal maior do losango")
+leia (diagonal1)
+escreval ("Digite o diagonal menor do losango")
+leia (diagonal2)
+area <- (diagonal1 * diagonal2) / 2
+escreval ("A área do losango é: ", area)
 
- 
+
 
 
 Fimalgoritmo

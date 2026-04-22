@@ -1,58 +1,32 @@
-Algoritmo "Calculadora com proteção"
+Algoritmo "Maior entre três valores"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição: Leia dois números reais e um caractere representando a
-// operação (+, -, *, /). Utilize decisão encadeada para escolher a
-// operação. Se for /, faça uma decisão simples aninhada para garantir
-//que o segundo número não seja zero antes de dividir, caso seja, exiba
-// "Erro:
-// Autor: Pedro Nunes da Silva
-// Data atual: 11/04/2026
+// Descrição: Ler três valores diferentes e mostrar qual deles é o
+// maior.
+// Autor(a): Pedro Nunes da Silva
+// Data atual: 16/04/2026
 Var
    // Seção de Declarações das variáveis
-   numero1,numero2:real
-   operacao: caractere
-   divisao,multiplicacao, adicao, subtracao: real
+   numero1, numero2, numero3: inteiro
+
 
 
 Inicio
    // Seção de Comandos, procedimento, funções, operadores, etc...
-   escreval ("Digite o primeiro número")
+   escreval("Digite o primeiro número: ")
    leia(numero1)
-   escreval ("Digite a operação que queira realizar: ")
-   leia (operacao)
-   escreval ("Digite o segundo número")
+   escreval("Digite o segundo número: ")
    leia(numero2)
-   multiplicacao<- (numero1 * numero2)
-   adicao<- (numero1 + numero2)
-   subtracao<- (numero1 - numero2)
-
-   se (operacao = "+") entao
-      adicao <- numero1 + numero2
-      escreval("O resultado da sua adição é: ", adicao)
-   senao
-      se (operacao = "-") entao
-         subtracao <- numero1 - numero2
-         escreval("O resultado da sua subtração é: ", subtracao)
+   escreval("Digite o terceiro número: ")
+   leia(numero3)
+   se (numero1 > numero2) e (numero1 > numero3) entao
+      escreval("O primeiro número digitado é o maior")
+   senão
+      se (numero2 > numero1) e (numero2 > numero3) entao
+         escreval("O segundo número digitado é o maior")
       senao
-         se (operacao = "*") entao
-            multiplicacao <- numero1 * numero2
-            escreval("O resultado da sua multiplicação é: ", multiplicacao)
-         senao
-            se (operacao = "/") entao
-               se (numero2 <> 0) entao
-                  divisao <- numero1 / numero2
-                  escreval("O resultado da sua divisão é: ", divisao)
-               senao
-                  escreval("Erro")
-               fimse
-            senao
-               escreval("Operação inválida")
-            fimse
-         fimse
+         escreval("O terceiro número digitado é o maior")
       fimse
    fimse
-
-
 
 Fimalgoritmo

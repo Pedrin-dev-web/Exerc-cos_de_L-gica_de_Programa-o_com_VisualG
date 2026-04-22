@@ -1,31 +1,25 @@
-Algoritmo "Tipos de Triângulo"
+Algoritmo "Ordem crescente de dois valores"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição:  Leia três valores que representam os lados de um
-//triângulo. Se todos forem iguais (Equilátero), se dois forem iguais
-// (Isósceles), se todos forem diferentes (Escaleno).
+// Descrição: Ler dois valores diferentes e exibi-los em ordem crescente.
 // Autor(a): Pedro Nunes da Silva
-// Data atual: 11/04/2026
+// Data atual: 15/04/2026
 Var
    // Seção de Declarações das variáveis
-   a, b, c: real
+   numero1, numero2: inteiro
+
 
 Inicio
    // Seção de Comandos, procedimento, funções, operadores, etc...
-   escreval ("Digite o lado A do triângulo: ")
-   leia (a)
-      escreval ("Digite o lado B do triângulo: ")
-   leia (b)
-      escreval ("Digite o lado C do triângulo: ")
-   leia (c)
+   escreval ("Digite o primeiro número: ")
+   leia (numero1)
+   escreval ("Digite o segundo número: ")
+   leia (numero2)
+   se (numero1 > numero2) entao
+      escreval (numero1, numero2)
+   senao
+      escreval (numero2, numero1)
+   fimse
 
-   se (a=b) e (b=c) entao
-      escreval ("Seu triângulo é equilátero")
-   senão
-      se (a=b) e (a=c) ou (b=c) entao
-         escreval ("Seu triângulo é isóseceles")
-         senao
-            escreval ("Seu triângulo é escaleno")
-         fimse
-      fimse
+
 Fimalgoritmo

@@ -1,33 +1,29 @@
-Algoritmo "Multa de trânsito"
+Algoritmo "Cálculo de salário com hora extra"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição: Leia a velocidade da via e a velocidade do veículo.
-// Se a velocidade do veículo for até o limite, "Sem multa". Se
-// ultrapassar em até 20%, "Multa Média". Se ultrapassar entre 21%
-//  e 50%, "Multa Grave". Se ultrapassar mais de 50%, "Multa Gravíssima".
+// Descrição: Ler as horas trabalhadas no mês e o salário por hora,
+// calcular o salário total incluindo horas extras.
 // Autor(a): Pedro Nunes da Silva
-// Data atual: 11/04/2026
+// Data atual: 15/04/2026
 Var
-   velocidade, limite, multa: real
+   // Seção de Declarações das variáveis
+   horas, salariohora, salariototal, horasextras: real
+
+
 
 Inicio
-   escreval ("Digite a velocidade que o carro passou")
-   leia (velocidade)
-   limite<- 50
-
-   se (velocidade<=limite) entao
-      escreval("Sem multa")
-   senão
-      multa <- ((velocidade - limite) / limite) * 100
-      se multa <= 20 entao
-         escreval("Multa Media")
-      senão
-         se multa <= 50 entao
-            escreval("Multa Grave")
-         senao
-            escreval("Multa Gravissima")
-         fimse
-      fimse
+   // Seção de Comandos, procedimento, funções, operadores, etc...
+   escreval("Digite o total de horas trabalhadas no mês: ")
+   leia(horas)
+   escreval("Digite o salário por hora: ")
+   leia(salariohora)
+   se horas > 160 entao
+      horasextras <- horas - 160
+      salariototal <- (160 * salariohora) + (horasextras * salariohora * 1.5)
+   senao
+      salario_total <- horas * salario_hora
    fimse
+
+   escreval("Salário total: ", salario_total:0:2)
 
 Fimalgoritmo

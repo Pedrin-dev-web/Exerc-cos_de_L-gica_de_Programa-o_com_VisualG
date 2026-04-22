@@ -1,50 +1,28 @@
-Algoritmo "Desconto por setor"
+Algoritmo "Média e aprovação do aluno"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição:  Leia o código do departamento de um produto
-// (1-Hardware, 2-Software, 3-Redes, Outros) e aplique um
-//desconto no preço lido: 10% para Hardware, 20% para Software,
-// 15% para Redes e 0% para outros.
+// Descrição: Ler duas notas, calcular a média aritmética e informar
+// se o aluno foi aprovado ou não.
 // Autor(a): Pedro Nunes da Silva
-// Data atual: 11/04/2026
+// Data atual: 15/04/2026
 Var
    // Seção de Declarações das variáveis
-   produto : inteiro
-   valor, desconto1, desconto2, desconto3: real
+   nota1, nota2, media: real
 
 
 Inicio
    // Seção de Comandos, procedimento, funções, operadores, etc...
-   escreval ("Digite o codigo do seu produto,")
-   leia (produto)
+   escreval ("Digite a primeira nota do aluno: ")
+   leia (nota1)
+   escreval ("Digite a segunda nota do aluno: ")
+   leia (nota2)
+   media<- ((nota1 * nota2) / 2)
 
-   se (produto=1) entao
-      escreval ("Digite o valor do seu produto")
-      leia (valor)
-      desconto1<- (valor * 10) / 100
-      escreval ("O seu Hadware ficou:R$ ", valor - desconto1)
-   senão
-      se (produto=2) entao
-         escreval ("Digite o valor do seu produto")
-         leia (valor)
-         desconto2<- (valor * 20) / 100
-         escreval ("O seu Software ficou:R$ ", valor - desconto2)
-      senão
-         se (produto=3) entao
-            escreval ("Digite o valor do seu produto")
-            leia (valor)
-            desconto3<- (valor * 15) / 100
-            escreval ("O da sua rede ficou:R$ ", valor - desconto3)
-         senao
-            escreval ("Digite o valor do seu produto")
-            leia (valor)
-            escreval (" O seu produto ficou :R$ ", valor)
-         fimse
-      fimse
+   se (media >=6) entao
+      escreval ("O aluno foi aprovado")
+   senao
+      escreval ("O aluno foi reprovado")
    fimse
-
-
-
 
 
 Fimalgoritmo

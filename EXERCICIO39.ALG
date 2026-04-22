@@ -1,30 +1,31 @@
-Algoritmo "Triângulo válido"
+Algoritmo "Verificação de formação de triângulo"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição: Leia três retas (A, B, C). Verifique se elas podem formar
-// um triângulo. A regra matemática exige que: (A < B + C) E (B < A + C)
-// E (C < A + B). Exiba "Forma um triângulo" ou "Não forma um triângulo".
-// Autor: Pedro Nunes da Silva
-// Data atual: 11/04/2026
+// Descrição: Ler três medidas e informar se elas podem formar um
+// triângulo.
+// Autor(a): Pedro Nunes da Silva
+// Data atual: 16/04/2026
 Var
    // Seção de Declarações das variáveis
    a, b, c: inteiro
 
 
+
 Inicio
    // Seção de Comandos, procedimento, funções, operadores, etc...
-   escreval ("Escreva a primeira reta: ")
+   escreval("Digite o primeiro valor: ")
    leia(a)
-   escreval ("Escreva a segundo reta: ")
+   escreval("Digite o segundo valor: ")
    leia(b)
-   escreval ("Escreva a terceira reta: ")
+   escreval("Digite o terceiro valor: ")
    leia(c)
 
-   se (a < b + c) e (b < a + c) e (c < a + b) entao
+   se (a < b + c) e (b < a + c e (c < a + b) entao
       escreval ("Forma um triângulo")
    senao
       escreval ("Não forma um triângulo")
    fimse
+
 
 
 Fimalgoritmo

@@ -1,38 +1,32 @@
-Algoritmo "Cálculo de IMC"
+Algoritmo "Área Total de Dois Retângulos"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição:  Leia o peso e a altura. Calcule o IMC
-//($IMC = peso / (altura * altura)$). Classifique:
-// < 18.5 (Abaixo do peso), entre 18.5 e 24.9 (Normal),
-//entre 25.0 e 29.9 (Sobrepeso), >= 30 (Obesidade).
+// Descrição: Leia a base e a altura de dois retângulos diferentes
+//e calcule a soma das áreas.
 // Autor(a): Pedro Nunes da Silva
-// Data atual: 11/04/2026
+// Data atual: 06/04/2026
 Var
-   // Seção de Declarações das variáveis
-   peso, altura, imc: real
+// Seção de Declarações das variáveis
+base1, base2, altura1, altura2, areatotal: real
 
 
 Inicio
-   // Seção de Comandos, procedimento, funções, operadores, etc...
-   escreval ("Digite o seu peso: ")
-   leia (peso)
-   escreval ("Digite o sua altura em metros (Ex:1.5, 1.6) : ")
-   leia (altura)
+// Seção de Comandos, procedimento, funções, operadores, etc...
+escreval ("Digite o valor da primeira base do retângulo: ")
+leia(base1)
+escreval ("Digite o valor da primeira altura do retângulo: ")
+leia(altura1)
+escreval ("Digite o valor da segunda base do retângulo: ")
+leia(base2)
+escreval ("Digite o valor da segunda altura do retângulo: ")
+leia(altura2)
 
-   imc<- (peso / (altura * altura))
-   se (imc < 18.5) entao
-      escreval ("Abaixo do peso")
-   senão
-      se (imc >= 18.5) e (imc<=24.9) entao
-         escreval("Normal")
-      senão
-         se (imc >= 25.0) e (imc <= 29.9) entao
-            escreval ("Sobrepeso")
-         senao
-            ("Obesidade")
-         fimse
-      fimse
-   fimse
+
+areatotal<- (base1*altura1) + (base2*altura2)
+
+escreval("A área dos dois retângulos é : ", areatotal)
+
+
 
 
 

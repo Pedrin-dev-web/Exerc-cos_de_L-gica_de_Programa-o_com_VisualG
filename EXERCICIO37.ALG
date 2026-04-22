@@ -1,32 +1,46 @@
-Algoritmo "Classificação de portas"
+Algoritmo "Soma dos dois maiores valores"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição: Leia o número de uma porta. Verifique se está no intervalo
-// de 0 a 1023 (Portas Conhecidas), 1024 a 49151 (Portas Registradas) OU
-//49152 a 65535 (Portas Dinâmicas). Valide também se o usuário digitou um
-// número negativo ou maior que 65535, exibindo "Porta Inválida".
-// Autor: Pedro Nunes da Silva
-// Data atual: 11/04/2026
+// Descrição: Ler três valores diferentes, identificar os dois maiores
+// e mostrar a soma deles.
+// Autor(a): Pedro Nunes da Silva
+// Data atual: 16/04/2026
 Var
    // Seção de Declarações das variáveis
-   porta:inteiro
+   numero1, numero2, numero3, soma: inteiro
+
+
+
 Inicio
    // Seção de Comandos, procedimento, funções, operadores, etc...
-   escreval ("Digite o número da sua porta")
-   leia (porta)
-
-   se (porta >=0) e (porta <=1023) entao
-      escreval ("Portas conhecidas")
+   escreval("Digite o primeiro número: ")
+   leia(numero1)
+   escreval("Digite o segundo número: ")
+   leia(numero2)
+   escreval("Digite o terceiro número: ")
+   leia(numero3)
+   se (numero1 > numero2) e (numero1 > numero3) e (numero2 > numero3) entao
+      soma<- numero1+ numero2
+      escreval("A soma dos dois maiores números é :", soma)
    senão
-      se (porta >=1024) e (porta <=49151) entao
-         escreval ("Portas registradas")
+      se (numero1 > numero2) e (numero1 > numero3) e (numero3 > numero2) entao
+         soma<- numero1+ numero3
+         escreval("A soma dos dois maiores números é :", soma)
       senão
-         se (porta >=49152) e (porta <=65535) entao
-            escreval ("Portas dinâmicas")
-         senao
-            escreval ("Porta inválida")
+         se (numero2 > numero1) e (numero1 > numero3) e (numero2 > numero3) entao
+            soma<- numero2+ numero1
+            escreval("A soma dos dois maiores números é :", soma)
+         senão
+            se (numero3 > numero1) e (numero3 > numero2) e (numero1 > numero2) entao
+               soma<- numero3+ numero1
+               escreval("A soma dos dois maiores números é :", soma)
+            senao
+               soma<- numero3+ numero2
+               escreval("A soma dos dois maiores números é :", soma)
+            fimse
          fimse
       fimse
    fimse
+
 
 Fimalgoritmo

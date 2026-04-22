@@ -1,34 +1,38 @@
-Algoritmo "Alocação em Cloud Server"
+Algoritmo "Resultado de uma partida de futebol"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição: Leia a quantidade de vCPUs e RAM solicitadas para uma
-//nova máquina virtual. Se vCPU <= 2 E RAM <= 4, exiba "Instância
-//Micro". Se (vCPU > 2 E vCPU <= 4) E (RAM > 4 E RAM <= 8), exiba
-//"Instância Média". Se vCPU > 4 OU RAM > 8, exiba "Necessário
-//aprovação superior para Instância Larga".
-// Autor: Pedro Nunes da Silva
-// Data atual: 11/04/2026
+// Descrição: Ler os nomes de dois times e seus gols, e informar o
+// vencedor ou empate.
+// Autor(a): Pedro Nunes da Silva
+// Data atual: 16/04/2026
 Var
    // Seção de Declarações das variáveis
-   cpu, ram : inteiro
+   time1, time2: caractere
+   gol1, gol2: inteiro
+
 
 
 Inicio
    // Seção de Comandos, procedimento, funções, operadores, etc...
-   escreval ("Digite a quantidade de vCPUs da sua nova máquina")
-   leia (cpu)
-   escreval ("Digite a quantidade de RAM da sua nova máquina")
-   leia (ram)
+   escreval("Digite o nome do primeiro time: ")
+   leia(time1)
+   escreval("Digite quantos gols o time fez: ")
+   leia(gol1)
+   escreval("Digite o nome do segundo time: ")
+   leia(time2)
+   escreval("Digite quantos gols o time fez: ")
+   leia(gol2)
 
-   se (cpu <= 2) e (ram <= 4) entao
-      escreval ("Instância micro")
+   se (gol1 > gol2) entao
+      escreval ("O time vencedor foi o time ", time1)
    senão
-      se (cpu > 2) e (cpu <= 4) e (ram > 4) e (ram <=8) entao
-         escreval ("Instância média")
+      se (gol1 = gol2) entao
+         escreval ("O jogo empatou")
       senao
-         escreval ("Necessário aprovação superior para instância larga")
+         escreval ("O time vencedor foi o time ", time2)
       fimse
    fimse
+
 
 
 

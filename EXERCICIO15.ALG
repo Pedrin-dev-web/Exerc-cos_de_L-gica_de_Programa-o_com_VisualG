@@ -1,25 +1,23 @@
-Algoritmo "Saldo de conta em nuvem"
+Algoritmo "Idade em Meses e Dias"
 // Disciplina: [Lógica de Programação com visualG]
 // Professor: Jailson
-// Descrição:  Leia o saldo de créditos em uma conta AWS.
-//Se o valor for menor que zero, exiba "Serviços suspensos",
-//senão exiba "Serviços ativos".
+// Descrição: Leia a idade de uma pessoa em anos e calcule a
+// idade aproximada em meses e dias.
 // Autor(a): Pedro Nunes da Silva
-// Data atual: 10/04/2026
+// Data atual: 06/04/2026
 Var
-// Seção de Declarações das variáveis 
-saldo:inteiro
+// Seção de Declarações das variáveis
+idade, meses, dias: inteiro
 
 
 Inicio
 // Seção de Comandos, procedimento, funções, operadores, etc... 
-escreval ("Digite o saldo de créditos da sua conta AWS")
-leia(saldo)
-se saldo < 0 entao
-escreval ("Serviços suspensos")
-senao
-escreval("Serviços ativos")
-fimse
+escreval ("Digite a sua idade")
+leia (idade)
+meses<- idade * 12
+dias <- idade * 365
+escreval ("Você tem ", meses, " em meses vividos")
+escreval ("Você tem ", dias, " em dias vividos")
 
 
 Fimalgoritmo
